@@ -1,0 +1,35 @@
+# Dart コードを静的解析するアナライザーの設定ファイル。
+# エラー・警告・lint（コードの書き方のチェック）を検出する。
+#
+# 検出された問題は、Dart に対応した IDE の画面に表示される
+# （https://dart.dev/tools#ides-and-editors）。
+# コマンドラインからは `flutter analyze` で実行できる。
+
+# 次の行で、Flutter のアプリ・パッケージ・プラグイン向けの推奨 lint ルールを有効にする。
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
+
+linter:
+  # このプロジェクトに適用する lint ルールは、下の rules で変更できる。
+  # 上で読み込んだ `package:flutter_lints/flutter.yaml` のルールを無効にしたり、
+  # 追加のルールを有効にしたりできる。使える lint の一覧と説明は
+  # https://dart.dev/lints にある。
+  #
+  # プロジェクト全体で無効にする代わりに、`// ignore: name_of_lint` や
+  # `// ignore_for_file: name_of_lint` を書くと、特定の行やファイルだけで
+  # 警告を抑えることもできる。
+  rules:
+    # avoid_print: false  # コメントを外すと `avoid_print` ルールを無効にする
+    # prefer_single_quotes: true  # コメントを外すと `prefer_single_quotes` ルールを有効にする
+
+# このファイルの詳しい説明は次のページにある。
+# https://dart.dev/guides/language/analysis-options

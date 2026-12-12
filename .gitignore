@@ -1,0 +1,52 @@
+# その他
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ 関連
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# .vscode フォルダには VS Code の起動設定やタスクが入る。
+# バージョン管理に含めたい場合もあるため、既定ではこの行をコメントアウトしている。
+#.vscode/
+
+# Flutter / Dart / Pub 関連
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# シンボル情報（クラッシュ解析用）関連
+app.*.symbols
+
+# 難読化関連
+app.*.map.json
+
+# Android Studio がビルド成果物を置く場所
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# ウィジェットプレビュー関連
+.widget_preview/
+
+# リリース署名用のファイル（絶対にコミットしない）
+*.jks
+*.keystore
+key.properties

@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- INTERNET 権限は開発時だけ必要（リリース版には含まれない）。
+         Flutter ツールが実行中のアプリと通信して、ブレークポイントの設定や
+         ホットリロードなどを行うために使う。
+    -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+</manifest>

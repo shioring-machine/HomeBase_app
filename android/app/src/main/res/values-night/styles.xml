@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- プロセスの起動中に Android のウィンドウへ適用するテーマ（OS のダークモードがオンのとき） -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <!-- アクティビティにスプラッシュ画面を表示する。Flutter エンジンが
+             最初の画面を描画すると自動的に消える -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+    <!-- プロセスの起動後すぐに Android のウィンドウへ適用するテーマ。
+         Flutter の UI を準備している間と、UI を表示している間にその背後に見える
+         Android ウィンドウの色を決める。
+
+         このテーマは Flutter の Android embedding V2 以降でのみ使われる。 -->
+    <style name="NormalTheme" parent="@android:style/Theme.Black.NoTitleBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+</resources>
